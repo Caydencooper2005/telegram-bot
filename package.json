@@ -1,0 +1,16 @@
+{
+  "name": "ulio-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot powered by Groq - 24/7 assistant",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.15.0",
+    "grammy": "^1.35.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
